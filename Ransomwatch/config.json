@@ -1,0 +1,28 @@
+{
+  "watch_path": "watch_folder",
+  "output_path": "output",
+
+  "time_window_seconds": 10,
+
+  "thresholds": {
+    "rename_events": 25,
+    "modified_events": 40,
+    "new_extensions_count": 8,
+    "ransom_note_hits": 1
+  },
+
+  "suspicious_extensions": [
+    ".locked",
+    ".encrypted",
+    ".crypto",
+    ".ransom",
+    ".enc"
+  ],
+
+  "ransom_note_filenames": [
+    "README_RESTORE_FILES.txt",
+    "README_DECRYPT.txt",
+    "HOW_TO_RECOVER.txt",
+    "RECOVER_FILES.txt"
+  ]
+}

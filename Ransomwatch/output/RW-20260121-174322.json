@@ -1,0 +1,31 @@
+{
+  "incident_id": "RW-20260121-174322",
+  "title": "Possible Ransomware Activity",
+  "severity": "CRITICAL",
+  "priority": "P1",
+  "trigger_reasons": [
+    "Ransom note dropped"
+  ],
+  "timestamp_utc": "2026-01-21T17:43:22Z",
+  "watch_path": "C:\\Users\\INFINIX\\Desktop\\Ransomwatch\\watch_folder",
+  "time_window_seconds": 10,
+  "evidence": {
+    "counts": {
+      "CREATED": 1,
+      "MODIFIED": 1
+    },
+    "suspicious_ext_unique_count": 1,
+    "ransom_note_hits": 1,
+    "sample_files": [
+      "watch_folder\\README_RESTORE_FILES.txt.locked",
+      "watch_folder\\README_RESTORE_FILES.txt"
+    ]
+  },
+  "recommended_actions": [
+    "Isolate the affected host from the network immediately.",
+    "Stop suspicious processes (if identified) and preserve memory if possible.",
+    "Collect forensic artifacts: file samples, process tree, logs.",
+    "Check for ransom note + extension patterns across endpoints.",
+    "Escalate to IR team and begin containment workflow."
+  ]
+}

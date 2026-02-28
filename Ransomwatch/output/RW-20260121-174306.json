@@ -1,0 +1,40 @@
+{
+  "incident_id": "RW-20260121-174306",
+  "title": "Possible Ransomware Activity",
+  "severity": "CRITICAL",
+  "priority": "P1",
+  "trigger_reasons": [
+    "Rename spike detected"
+  ],
+  "timestamp_utc": "2026-01-21T17:43:06Z",
+  "watch_path": "C:\\Users\\INFINIX\\Desktop\\Ransomwatch\\watch_folder",
+  "time_window_seconds": 10,
+  "evidence": {
+    "counts": {
+      "CREATED": 129,
+      "DELETED": 59,
+      "RENAMED": 59
+    },
+    "suspicious_ext_unique_count": 1,
+    "ransom_note_hits": 0,
+    "sample_files": [
+      "watch_folder\\document_047.txt.locked",
+      "watch_folder\\document_052.txt.locked",
+      "watch_folder\\document_046.txt.locked",
+      "watch_folder\\document_050.txt.locked",
+      "watch_folder\\document_023.txt.locked",
+      "watch_folder\\document_034.txt.locked",
+      "watch_folder\\document_027.txt.locked",
+      "watch_folder\\document_048.txt.locked",
+      "watch_folder\\document_024.txt.locked",
+      "watch_folder\\document_041.txt.locked"
+    ]
+  },
+  "recommended_actions": [
+    "Isolate the affected host from the network immediately.",
+    "Stop suspicious processes (if identified) and preserve memory if possible.",
+    "Collect forensic artifacts: file samples, process tree, logs.",
+    "Check for ransom note + extension patterns across endpoints.",
+    "Escalate to IR team and begin containment workflow."
+  ]
+}
